@@ -1,0 +1,10 @@
+
+/* Retech animated startup splash */
+@keyframes loader-ring {
+  0%, 100% { transform: scale(.88); opacity: .3; }
+  50% { transform: scale(1.08); opacity: .8; }
+}
+@keyframes loader-logo {
+  0%, 100% { transform: scale(.94); filter: drop-shadow(0 0 6px rgba(34,211,238,.2)); }
+  50% { transform: scale(1.05); filter: drop-shadow(0 0 18px rgba(34,211,238,.75)); }
+}
